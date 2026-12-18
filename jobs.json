@@ -1,0 +1,2816 @@
+{
+  "updated": "2026-12-18",
+  "from": "2026-11-19",
+  "jobs": [
+    {
+      "id": 1210329,
+      "title": "酒店前厅接待",
+      "company": "石家庄市新世界房地产开发有限公司张家口威尼斯大酒店",
+      "brand": "石家庄市新世界房地产开发有限公司张家口威尼斯大酒店",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231544807086884128",
+      "status": "open",
+      "cities": [
+        "张家口"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "张家口"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "酒店前台",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届毕业生或者是在校实习生（大学应届或者毕业2年之内，实习6个月到1年，再短的不行，不找假期工！不招假期工！！不招假期工重要的事情说三遍",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 3500,
+      "salary_max": 5000,
+      "skills": [],
+      "posted_at": "2026-12-15T08:30:43",
+      "first_seen_at": "2026-12-15T20:56:57.242570",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1210023,
+      "title": "环境管理岗（西安）(J16161)",
+      "company": "中海物业",
+      "brand": "中海物业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gxeVeThEIQ4hTDQQYd3Ik.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://copm.zhiye.com/campus/detail?jobAdId=730b31ce-1f33-45cf-858c-38f844d0854d",
+      "status": "open",
+      "cities": [
+        "西安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "家政/保洁",
+      "category_l3": "保洁主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "园林"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，环境管理、园林及相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-15T07:21:17",
+      "first_seen_at": "2026-12-15T20:39:12.022805",
+      "last_seen_at": "2026-12-17T20:18:52.821875"
+    },
+    {
+      "id": 1210402,
+      "title": "餐厅传菜",
+      "company": "杭州禧粤鱼捞餐饮管理有限公司",
+      "brand": "杭州禧粤鱼捞餐饮管理",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231527733702694064",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "传菜员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "有无餐饮经验均可，新手可带教",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4000,
+      "salary_max": 6000,
+      "skills": [
+        "有效健康证（入职前办理）"
+      ],
+      "posted_at": "2026-12-15T05:39:05",
+      "first_seen_at": "2026-12-15T20:56:57.242570",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1207791,
+      "title": "见习经理（荆州万达）",
+      "company": "达美乐中国",
+      "brand": "达美乐中国",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4A2DjK21nlx15gN0M4g7eiQ.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/dominos/7583#/job/be592e78-da09-4bc3-94f9-9a7b7306b404",
+      "status": "open",
+      "cities": [
+        "荆州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "荆州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "储备店长",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生或转行者均可",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-14T02:44:43",
+      "first_seen_at": "2026-12-14T21:08:21.727434",
+      "last_seen_at": "2026-12-17T21:07:02.614136"
+    },
+    {
+      "id": 1205294,
+      "title": "木屋烧烤门店储备干部",
+      "company": "深圳市正君餐饮管理顾问有限公司",
+      "brand": "深圳市正君餐饮管理顾问",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/s54Gp1Lhg533GlmNKH4eoO.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230962922887578919",
+      "status": "open",
+      "cities": [
+        "深圳",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "储备店长",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "食品科学与工程类",
+        "烹饪与营养教育",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "本岗位为新店管理人才定向培养岗，面向 24-26 届毕业生\n26届大专及以上学历，食品、烹饪、管理类相关专业，春节可留年优先；",
+      "major_requirement": "食品、烹饪、管理类相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "1-3年",
+      "graduation_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5500,
+      "salary_max": 7500,
+      "skills": [
+        "有效食品健康证"
+      ],
+      "posted_at": "2026-12-11T08:09:43",
+      "first_seen_at": "2026-12-11T21:04:08.425316",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1205295,
+      "title": "木屋烧烤门店储备干部",
+      "company": "深圳市正君餐饮管理顾问有限公司",
+      "brand": "深圳市正君餐饮管理顾问",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/s54Gp1Lhg533GlmNKH4eoO.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230962600261715223",
+      "status": "open",
+      "cities": [
+        "深圳",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "储备店长",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "食品科学与工程类",
+        "烹饪与营养教育",
+        "管理学",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "本岗位为新店管理人才定向培养岗，面向 24-26 届毕业生\n26届大专及以上学历，食品、烹饪、管理类相关专业，春节可留年优先；",
+      "major_requirement": "26届大专及以上学历，食品、烹饪、管理类相关专业，春节可留年优先；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "1-3年",
+      "graduation_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5500,
+      "salary_max": 7500,
+      "skills": [
+        "有效食品健康证"
+      ],
+      "posted_at": "2026-12-11T08:06:33",
+      "first_seen_at": "2026-12-11T21:04:08.425316",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1204907,
+      "title": "零售管培生（全国）8244",
+      "company": "孩子王",
+      "brand": "孩子王",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "listed"
+      ],
+      "url": "https://jobs.cekid.com/rkhy/rkhy-recruitment/postDetail?postId=16912",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": "门店店长",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "学历背景：27届本科及以上学历毕业生，专业不限。",
+      "major_requirement": "专业不限。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通表达能力"
+      ],
+      "posted_at": "2026-12-11T06:24:06",
+      "first_seen_at": "2026-12-11T20:34:38.687993",
+      "last_seen_at": "2026-12-17T20:38:36.551235"
+    },
+    {
+      "id": 1205517,
+      "title": "电源维护（河池）",
+      "company": "中国电信河池分公司",
+      "brand": "中国电信河池分公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://wejob.chinatelecom.com.cn/wt/TELE/mobweb/v8/position/detail?postId=142017",
+      "status": "open",
+      "cities": [
+        "河池"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广西",
+          "city": "河池"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "维修服务",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "全国英语四级考试425分及以上、托福不低于75分或雅思不低于5.5分"
+      ],
+      "posted_at": "2026-12-11T03:30:25",
+      "first_seen_at": "2026-12-11T21:27:57.031606",
+      "last_seen_at": "2026-12-17T20:50:41.813316"
+    },
+    {
+      "id": 1201475,
+      "title": "沃尔玛业态社区店管培生",
+      "company": "沃尔玛中国",
+      "brand": "沃尔玛中国",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://walmart.zhaopin.com",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-09T07:55:00",
+      "first_seen_at": "2026-12-10T01:54:40.048851",
+      "last_seen_at": "2026-12-10T01:55:02.541630"
+    },
+    {
+      "id": 1201474,
+      "title": "沃尔玛业态社区店管培生",
+      "company": "沃尔玛中国",
+      "brand": "沃尔玛中国",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://walmart.zhaopin.com",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-09T07:55:00",
+      "first_seen_at": "2026-12-10T01:54:40.048851",
+      "last_seen_at": "2026-12-10T01:55:02.923513"
+    },
+    {
+      "id": 1201473,
+      "title": "沃尔玛业态社区店管培生",
+      "company": "沃尔玛中国",
+      "brand": "沃尔玛中国",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://walmart.zhaopin.com",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-09T07:55:00",
+      "first_seen_at": "2026-12-10T01:54:40.048851",
+      "last_seen_at": "2026-12-10T01:55:00.877447"
+    },
+    {
+      "id": 1201239,
+      "title": "前台接待",
+      "company": "希尔顿",
+      "brand": "希尔顿",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ZYMoH30qw9u49bWXa2gHDAL.svg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=dec78981-328f-4fbd-ae2f-076e99bf95ec",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "酒店前台",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "工商管理",
+        "旅游管理",
+        "酒店管理",
+        "会展经济与管理"
+      ],
+      "graduation_requirement": "在读大专及以上学历，酒店管理、旅游管理、会展经济与管理、工商管理等相关专业优先；",
+      "major_requirement": "酒店管理、旅游管理、会展经济与管理、工商管理等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "普通话标准",
+        "Office办公软件（Word、Excel、PPT）",
+        "酒店管理系统（PMS）操作"
+      ],
+      "posted_at": "2026-12-09T06:55:44",
+      "first_seen_at": "2026-12-09T21:43:56.941275",
+      "last_seen_at": "2026-12-17T21:12:52.128260"
+    },
+    {
+      "id": 1201258,
+      "title": "见习经理（光谷万象天地店）",
+      "company": "达美乐中国",
+      "brand": "达美乐中国",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4A2DjK21nlx15gN0M4g7eiQ.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/dominos/7583#/job/74dddff4-860b-432c-9ef5-030b197346c9",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "储备店长",
+      "education_min": "none",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生或转行者均可",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-09T05:22:47",
+      "first_seen_at": "2026-12-09T21:44:36.822243",
+      "last_seen_at": "2026-12-17T21:07:02.614136"
+    },
+    {
+      "id": 1196683,
+      "title": "前台接待员",
+      "company": "Shenzhen Marriott Hotel Nanshan",
+      "brand": "Shenzhen Marriott Hotel Nanshan",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/fd7f3423-75bd-4567-b2e2-72c15d844463",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "酒店前台",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "可接受有酒店实习经验的优秀应届生。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "1-3年",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4000,
+      "salary_max": 4500,
+      "skills": [
+        "中英文沟通能力",
+        "Opera"
+      ],
+      "posted_at": "2026-12-08T09:47:30",
+      "first_seen_at": "2026-12-08T19:17:10.050044",
+      "last_seen_at": "2026-12-17T20:01:00.385987"
+    },
+    {
+      "id": 1198649,
+      "title": "电源维护（来宾）",
+      "company": "中国电信来宾分公司",
+      "brand": "中国电信来宾分公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://wejob.chinatelecom.com.cn/wt/TELE/mobweb/v8/position/detail?postId=142012",
+      "status": "open",
+      "cities": [
+        "来宾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广西",
+          "city": "来宾"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "维修服务",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "全国英语四级考试425分及以上",
+        "托福不低于75分",
+        "雅思不低于5.5分"
+      ],
+      "posted_at": "2026-12-08T02:35:45",
+      "first_seen_at": "2026-12-08T21:27:58.034462",
+      "last_seen_at": "2026-12-17T20:50:41.813316"
+    },
+    {
+      "id": 1198156,
+      "title": "俄语宾客关系专员",
+      "company": "海南亿隆城建投资有限公司文昌鲁能希尔顿酒店",
+      "brand": "海南亿隆城建投资有限公司文昌鲁能希尔顿酒店",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230527866792575919",
+      "status": "open",
+      "cities": [
+        "文昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "海南",
+          "city": "文昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "酒店前台",
+      "education_min": "none",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "俄语听、说、读、写"
+      ],
+      "posted_at": "2026-12-08T00:00:00",
+      "first_seen_at": "2026-12-08T20:31:27.145959",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1196003,
+      "title": "前台接待",
+      "company": "中旅酒店-广西荔园饭店投资有限公司",
+      "brand": "中国旅游集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230384318432674655",
+      "status": "open",
+      "cities": [
+        "南宁"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广西",
+          "city": "南宁"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "酒店前台",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售",
+        "食品/农业"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 3000,
+      "salary_max": 3600,
+      "skills": [
+        "基础英语口语沟通能力"
+      ],
+      "posted_at": "2026-12-07T09:00:00",
+      "first_seen_at": "2026-12-07T20:58:51.873400",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1194528,
+      "title": "见习经理（肇庆）",
+      "company": "达美乐中国",
+      "brand": "达美乐中国",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4A2DjK21nlx15gN0M4g7eiQ.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/dominos/7583#/job/0b7524be-2db1-40cd-9872-54aa3769ebb9",
+      "status": "open",
+      "cities": [
+        "肇庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "肇庆"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "储备店长",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "大专及以上学历，应届生或转行者均可，热爱餐饮行业",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "零经验培养：专属带教计划，从基层到管理的系统性成长",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-07T02:02:54",
+      "first_seen_at": "2026-12-07T19:18:31.647324",
+      "last_seen_at": "2026-12-17T21:07:02.614136"
+    },
+    {
+      "id": 1196750,
+      "title": "27届校招岗位 VIP接待岗位（国内大中型客车行业龙头制造企业）",
+      "company": "河南汇融国际猎头有限公司",
+      "brand": "河南汇融国际猎头",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dAo7B1LA0V5477b014DBOg9.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230345896041120604",
+      "status": "open",
+      "cities": [
+        "郑州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "郑州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "礼仪/迎宾/接待",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "食品科学与工程类",
+        "粮食工程",
+        "工商管理类",
+        "公共管理类",
+        "公共事业管理",
+        "电子商务类",
+        "旅游管理类"
+      ],
+      "graduation_requirement": "27届校招岗位\n专业要求：2027届毕业生、公办大专",
+      "major_requirement": "专业要求：2027届毕业生、公办大专\n公共管理类、公共服务类、公共事业类、语言类、铁道运输类、航空运输类、旅游类、餐饮类、粮食类、食品类、经济贸易类、工商管理类、电子商务类等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 2800,
+      "salary_max": 4500,
+      "skills": [],
+      "posted_at": "2026-12-06T16:00:00",
+      "first_seen_at": "2026-12-08T19:20:01.294410",
+      "last_seen_at": "2026-12-17T19:15:08.778784"
+    },
+    {
+      "id": 1194363,
+      "title": "精品超市事业部-营运管培生-太原",
+      "company": "华润万家有限公司",
+      "brand": "华润万家",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230367565191316316",
+      "status": "open",
+      "cities": [
+        "太原"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山西",
+          "city": "太原"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": "门店店长",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，专业不限；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "商品的流通渠道",
+        "零售超市功能规划及设备配置",
+        "沟通表达能力",
+        "团队协作能力",
+        "目标管理能力"
+      ],
+      "posted_at": "2026-12-06T16:00:00",
+      "first_seen_at": "2026-12-07T19:08:15.308210",
+      "last_seen_at": "2026-12-17T19:06:51.171197"
+    },
+    {
+      "id": 1192821,
+      "title": "酒店管理岗",
+      "company": "中旅国际-中旅（茫崖）旅游开发有限公司",
+      "brand": "中国旅游集团",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229952584343880540",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "酒店经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "酒店管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "酒店管理等专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "运营流程",
+        "成本核算"
+      ],
+      "posted_at": "2026-12-04T08:30:00",
+      "first_seen_at": "2026-12-04T20:25:26.145448",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1192815,
+      "title": "维护运营岗",
+      "company": "中旅国际-中旅（云南）旅游发展有限公司",
+      "brand": "中国旅游集团",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229952572348171100",
+      "status": "open",
+      "cities": [
+        "大理白族自治州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "云南",
+          "city": "大理白族自治州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "安保服务",
+      "category_l3": "保安",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "本职工作所需的安全生产知识",
+        "安全生产技能",
+        "相应资格证书",
+        "本岗位的安全生产风险和应急处置措施",
+        "应急逃生知识",
+        "互救自救能力",
+        "沟通表达能力",
+        "观察能力",
+        "应变能力"
+      ],
+      "posted_at": "2026-12-04T08:30:00",
+      "first_seen_at": "2026-12-04T20:25:26.145448",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1192709,
+      "title": "前厅运营岗",
+      "company": "中旅国际-吉林省松花湖国际度假区开发有限公司",
+      "brand": "中国旅游集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229952575535842140",
+      "status": "open",
+      "cities": [
+        "吉林"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "吉林",
+          "city": "吉林"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "酒店前台",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产",
+        "消费/零售",
+        "食品/农业"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语基础口语",
+        "基础计算机操作"
+      ],
+      "posted_at": "2026-12-04T08:30:00",
+      "first_seen_at": "2026-12-04T20:25:26.145448",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1192708,
+      "title": "客房运营岗",
+      "company": "中旅国际-吉林省松花湖国际度假区开发有限公司",
+      "brand": "中国旅游集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229952576206930780",
+      "status": "open",
+      "cities": [
+        "吉林"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "吉林",
+          "city": "吉林"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "客房经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产",
+        "消费/零售",
+        "食品/农业"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "酒店客房操作流程",
+        "服务技能",
+        "培训技巧",
+        "应急处理能力",
+        "沟通能力"
+      ],
+      "posted_at": "2026-12-04T08:30:00",
+      "first_seen_at": "2026-12-04T20:25:26.145448",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1188676,
+      "title": "2027届储备店长-长株潭（长沙人社微信公众号）",
+      "company": "瑞幸咖啡(ADR)",
+      "brand": "瑞幸咖啡",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1EjxuRE1Qp95sV5L1LLM5D.jpg",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/lkcoffee/45257#/job/7f3ece7c-a1b3-444d-82c1-98284c9d0592",
+      "status": "open",
+      "cities": [
+        "长沙",
+        "株洲",
+        "湘潭"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        },
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "株洲"
+        },
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "湘潭"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "储备店长",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届储备店长-长株潭（长沙人社微信公众号）\n2027届大专及以上应届毕业生，不限专业，具相关实习或兼职经历优先",
+      "major_requirement": "不限专业",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-03T09:40:15",
+      "first_seen_at": "2026-12-03T17:58:32.101698",
+      "last_seen_at": "2026-12-17T20:00:47.167151"
+    },
+    {
+      "id": 1188678,
+      "title": "2027届储备店长-长株潭（星城e就业平台）",
+      "company": "瑞幸咖啡(ADR)",
+      "brand": "瑞幸咖啡",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1EjxuRE1Qp95sV5L1LLM5D.jpg",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/lkcoffee/45257#/job/1a69bd09-1fd1-4f44-b2cc-a155815e17e8",
+      "status": "open",
+      "cities": [
+        "长沙",
+        "株洲",
+        "湘潭"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        },
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "株洲"
+        },
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "湘潭"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "储备店长",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届储备店长-长株潭（星城e就业平台）\n2027届大专及以上应届毕业生，不限专业，具相关实习或兼职经历优先",
+      "major_requirement": "不限专业",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通协调能力"
+      ],
+      "posted_at": "2026-12-03T09:27:40",
+      "first_seen_at": "2026-12-03T17:58:32.101698",
+      "last_seen_at": "2026-12-17T20:00:47.167151"
+    },
+    {
+      "id": 1188524,
+      "title": "餐饮管培生",
+      "company": "杭州禧粤鱼捞餐饮管理有限公司",
+      "brand": "杭州禧粤鱼捞餐饮管理",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229810526220190343",
+      "status": "open",
+      "cities": [
+        "杭州",
+        "上海",
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "储备店长",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "有无餐饮经验均可，优秀应届生优先。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "有无餐饮经验均可，优秀应届生优先",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4800,
+      "salary_max": 6000,
+      "skills": [],
+      "posted_at": "2026-12-03T09:20:21",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1190947,
+      "title": "见习经理（株洲神农万达）",
+      "company": "达美乐中国",
+      "brand": "达美乐中国",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4A2DjK21nlx15gN0M4g7eiQ.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/dominos/7583#/job/ec484419-5b20-4100-82e8-fd3b5c473d28",
+      "status": "open",
+      "cities": [
+        "株洲"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "株洲"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "储备店长",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生或转行者均可",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-03T02:13:28",
+      "first_seen_at": "2026-12-03T19:06:16.387129",
+      "last_seen_at": "2026-12-17T21:07:02.614136"
+    },
+    {
+      "id": 1188681,
+      "title": "2027届储备店长-太原",
+      "company": "瑞幸咖啡(ADR)",
+      "brand": "瑞幸咖啡",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1EjxuRE1Qp95sV5L1LLM5D.jpg",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/lkcoffee/45257#/job/86325404-3065-41b7-b3aa-b6cc346b8a17",
+      "status": "open",
+      "cities": [
+        "太原"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山西",
+          "city": "太原"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "储备店长",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届储备店长-太原\n2026届大专及以上应届毕业生，不限专业，具相关实习或兼职经历优先。",
+      "major_requirement": "不限专业",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通协调能力",
+        "执行能力"
+      ],
+      "posted_at": "2026-12-02T03:16:13",
+      "first_seen_at": "2026-12-03T17:58:32.101698",
+      "last_seen_at": "2026-12-17T20:00:47.167151"
+    },
+    {
+      "id": 1188545,
+      "title": "迎宾接待岗",
+      "company": "杭州禧粤鱼捞餐饮管理有限公司",
+      "brand": "杭州禧粤鱼捞餐饮管理",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229513844458786821",
+      "status": "open",
+      "cities": [
+        "上海",
+        "杭州",
+        "南京",
+        "嘉兴"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        },
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "嘉兴"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "服务员",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4500,
+      "salary_max": 6000,
+      "skills": [],
+      "posted_at": "2026-12-01T08:11:40",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1188550,
+      "title": "传菜员",
+      "company": "杭州禧粤鱼捞餐饮管理有限公司",
+      "brand": "杭州禧粤鱼捞餐饮管理",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229480515848110095",
+      "status": "open",
+      "cities": [
+        "杭州",
+        "南京",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "传菜员",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有餐厅工作经验者优先。无经验新人小白也行，有老师傅带",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4000,
+      "salary_max": 5000,
+      "skills": [],
+      "posted_at": "2026-12-01T02:42:02",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1176484,
+      "title": "GC Voyager - Rooms Operations - Renaissance Suzhou Hotel",
+      "company": "Renaissance Suzhou Hotel",
+      "brand": "Renaissance Suzhou Hotel",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/32d1b455-edf7-4bdf-863f-e7b15137280c",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "To become a Voyage participant, your graduation time must be between June 2025 and August 2027.",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2025,
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "English & Mandarin speaking",
+        "critical-thinking & interpersonal communication skills"
+      ],
+      "posted_at": "2026-11-27T15:14:45",
+      "first_seen_at": "2026-11-27T19:00:20.958260",
+      "last_seen_at": "2026-12-17T20:01:00.385987"
+    },
+    {
+      "id": 1178784,
+      "title": "学生见习经理-南昌",
+      "company": "达美乐中国",
+      "brand": "达美乐中国",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4A2DjK21nlx15gN0M4g7eiQ.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/dominos/118054#/job/765637d9-5e3c-4a98-90a8-9ce460fabc41",
+      "status": "open",
+      "cities": [
+        "南昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "南昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "储备店长",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "大专及以上应届毕业生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-27T15:08:12",
+      "first_seen_at": "2026-11-27T21:34:04.602437",
+      "last_seen_at": "2026-12-17T19:15:43.077822"
+    },
+    {
+      "id": 1178550,
+      "title": "沃尔玛社区店管培生-广州",
+      "company": "沃尔玛业态",
+      "brand": "沃尔玛业态",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://xiaoyuan.zhaopin.com/job/CC133722010J40903187810",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": "卖场经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "1.本科及以上应届毕业生，专业不限。",
+      "major_requirement": "专业不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验要求：不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8000,
+      "skills": [],
+      "posted_at": "2026-11-27T07:10:12.574000",
+      "first_seen_at": "2026-11-27T21:00:43.248050",
+      "last_seen_at": "2026-12-17T19:16:30.292747"
+    },
+    {
+      "id": 1178549,
+      "title": "沃尔玛社区店管培生-深圳",
+      "company": "沃尔玛业态",
+      "brand": "沃尔玛业态",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://xiaoyuan.zhaopin.com/job/CC133722010J40903187410",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": "门店店长",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科及以上应届毕业生，专业不限。",
+      "major_requirement": "本科及以上应届毕业生，专业不限。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验要求：不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8000,
+      "skills": [
+        "学习能力",
+        "沟通能力",
+        "领导力"
+      ],
+      "posted_at": "2026-11-27T07:09:56.233000",
+      "first_seen_at": "2026-11-27T21:00:43.248050",
+      "last_seen_at": "2026-12-17T19:16:30.292747"
+    },
+    {
+      "id": 1173801,
+      "title": "2027届管培生（武汉）(J11246)",
+      "company": "湖北悦联商业管理有限公司",
+      "brand": "湖北悦联商业管理",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Fp7dLEpyFJ4fKUZw21FUGw.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228752061963964123",
+      "status": "open",
+      "cities": [
+        "武汉",
+        "孝感"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        },
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "孝感"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": "卖场经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": "2027届管培生（武汉）(J11246)\n2027届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业；",
+      "major_requirement": "2027届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7500,
+      "salary_max": 7500,
+      "skills": [],
+      "posted_at": "2026-11-26T12:00:00",
+      "first_seen_at": "2026-11-26T19:00:20.963373",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1173798,
+      "title": "管培生（武汉）(J10184)",
+      "company": "湖北悦联商业管理有限公司",
+      "brand": "湖北悦联商业管理",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Fp7dLEpyFJ4fKUZw21FUGw.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228753482608283355",
+      "status": "open",
+      "cities": [
+        "武汉",
+        "孝感"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        },
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "孝感"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": "门店店长",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": "2024-2026届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业；",
+      "major_requirement": "2024-2026届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
+      "graduation_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7500,
+      "salary_max": 7500,
+      "skills": [],
+      "posted_at": "2026-11-26T12:00:00",
+      "first_seen_at": "2026-11-26T19:00:20.963373",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1173713,
+      "title": "2027届管培生（江苏）(J11247)",
+      "company": "湖北悦联商业管理有限公司",
+      "brand": "湖北悦联商业管理",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Fp7dLEpyFJ4fKUZw21FUGw.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228753021587164866",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": "卖场经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": "2027届管培生（江苏）(J11247)\n2027届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业；",
+      "major_requirement": "2027届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 8000,
+      "skills": [
+        "发现问题及解决问题的能力",
+        "总结思考",
+        "沟通能力",
+        "组织协调能力"
+      ],
+      "posted_at": "2026-11-26T12:00:00",
+      "first_seen_at": "2026-11-26T19:00:20.963373",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1173712,
+      "title": "管培生（江苏）(J10951)",
+      "company": "湖北悦联商业管理有限公司",
+      "brand": "湖北悦联商业管理",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Fp7dLEpyFJ4fKUZw21FUGw.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228754026206858961",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": ""
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": "卖场经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": "1.2024-2026届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业；",
+      "major_requirement": "2024-2026届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
+      "graduation_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 8000,
+      "skills": [
+        "发现问题及解决问题的能力",
+        "沟通能力",
+        "组织协调能力"
+      ],
+      "posted_at": "2026-11-26T12:00:00",
+      "first_seen_at": "2026-11-26T19:00:20.963373",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1173888,
+      "title": "零售管培生（全国）",
+      "company": "孩子王",
+      "brand": "孩子王",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "listed"
+      ],
+      "url": "https://jobs.cekid.com/rkhy/rkhy-recruitment/postDetail?postId=16880",
+      "status": "open",
+      "cities": [
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": "门店店长",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "学历背景：27届本科及以上学历毕业生，专业不限。",
+      "major_requirement": "专业不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通表达能力"
+      ],
+      "posted_at": "2026-11-26T11:51:15",
+      "first_seen_at": "2026-11-26T19:01:26.332158",
+      "last_seen_at": "2026-12-17T20:38:36.551235"
+    },
+    {
+      "id": 1170331,
+      "title": "零售管培生（湖南永州）-上市公司/五险一金",
+      "company": "孩子王",
+      "brand": "孩子王",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "listed"
+      ],
+      "url": "https://jobs.cekid.com/rkhy/rkhy-recruitment/postDetail?postId=16875",
+      "status": "open",
+      "cities": [
+        "永州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "永州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": "门店店长",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "27届本科及以上学历毕业生，专业不限，优秀可放宽到大专。",
+      "major_requirement": "专业不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通表达能力",
+        "客户服务意识"
+      ],
+      "posted_at": "2026-11-25T14:54:04",
+      "first_seen_at": "2026-11-25T19:01:07.810583",
+      "last_seen_at": "2026-12-17T20:38:36.551235"
+    },
+    {
+      "id": 1170333,
+      "title": "零售管培生（湖南永州）-上市公司/五险一金",
+      "company": "孩子王",
+      "brand": "孩子王",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "listed"
+      ],
+      "url": "https://jobs.cekid.com/rkhy/rkhy-recruitment/postDetail?postId=16874",
+      "status": "open",
+      "cities": [
+        "永州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "永州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": "门店店长",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "学历背景：27届本科及以上学历毕业生，专业不限。",
+      "major_requirement": "专业不限。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通表达能力",
+        "客户服务意识"
+      ],
+      "posted_at": "2026-11-25T14:36:38",
+      "first_seen_at": "2026-11-25T19:01:07.810583",
+      "last_seen_at": "2026-12-17T20:38:36.551235"
+    },
+    {
+      "id": 1170335,
+      "title": "27届零售管培生（广东）",
+      "company": "孩子王",
+      "brand": "孩子王",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "listed"
+      ],
+      "url": "https://jobs.cekid.com/rkhy/rkhy-recruitment/postDetail?postId=16871",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "零售",
+      "category_l3": "门店店长",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "27届零售管培生（广东）\n学历背景：27届本科及以上学历毕业生，专业不限。",
+      "major_requirement": "专业不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通表达能力"
+      ],
+      "posted_at": "2026-11-25T04:05:45",
+      "first_seen_at": "2026-11-25T19:01:07.810583",
+      "last_seen_at": "2026-12-17T20:38:36.551235"
+    },
+    {
+      "id": 1169703,
+      "title": "运维工程师（太原）",
+      "company": "儒意电影",
+      "brand": "儒意电影",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/9d2HLv8dUh3Lmtem1Oe0aO.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://ruyifilm.zhiye.com/campus/detail?jobAdId=a2a41173-04c9-49a3-a0dd-fd16e0aedc45",
+      "status": "open",
+      "cities": [
+        "太原"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山西",
+          "city": "太原"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "维修服务",
+      "category_l3": null,
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "电气类",
+        "电气工程及其自动化"
+      ],
+      "graduation_requirement": "2027届应届毕业生，电气、设备、暖通等相关专业；",
+      "major_requirement": "2027届应届毕业生，电气、设备、暖通等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [
+        "电工特种作业操作证",
+        "电工实操能力"
+      ],
+      "posted_at": "2026-11-24T11:38:22",
+      "first_seen_at": "2026-11-24T23:03:40.541462",
+      "last_seen_at": "2026-12-17T21:52:19.553730"
+    },
+    {
+      "id": 1169704,
+      "title": "运维工程师（济南）",
+      "company": "儒意电影",
+      "brand": "儒意电影",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/9d2HLv8dUh3Lmtem1Oe0aO.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://ruyifilm.zhiye.com/campus/detail?jobAdId=5a038013-53be-46b3-a675-b98f5064d5de",
+      "status": "open",
+      "cities": [
+        "济南"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "济南"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "维修服务",
+      "category_l3": null,
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "电气类",
+        "电气工程及其自动化"
+      ],
+      "graduation_requirement": "2027届应届毕业生，电气、设备、暖通等相关专业；",
+      "major_requirement": "2027届应届毕业生，电气、设备、暖通等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "电工特种作业操作证",
+        "电工实操能力"
+      ],
+      "posted_at": "2026-11-24T11:35:16",
+      "first_seen_at": "2026-11-24T23:03:40.541462",
+      "last_seen_at": "2026-12-17T21:52:19.553730"
+    },
+    {
+      "id": 1169705,
+      "title": "运维工程师（长沙）",
+      "company": "儒意电影",
+      "brand": "儒意电影",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/9d2HLv8dUh3Lmtem1Oe0aO.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://ruyifilm.zhiye.com/campus/detail?jobAdId=27945af8-5a11-4e50-a29b-a3ebe8b3a943",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "维修服务",
+      "category_l3": null,
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "电气类",
+        "电气工程及其自动化"
+      ],
+      "graduation_requirement": "2027届应届毕业生，电气、设备、暖通等相关专业",
+      "major_requirement": "2027届应届毕业生，电气、设备、暖通等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "电工特种作业操作证",
+        "电工实操能力"
+      ],
+      "posted_at": "2026-11-24T11:30:01",
+      "first_seen_at": "2026-11-24T23:03:40.541462",
+      "last_seen_at": "2026-12-17T21:52:19.553730"
+    },
+    {
+      "id": 1169706,
+      "title": "运维工程师（武汉）",
+      "company": "儒意电影",
+      "brand": "儒意电影",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/9d2HLv8dUh3Lmtem1Oe0aO.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://ruyifilm.zhiye.com/campus/detail?jobAdId=2b194259-d461-48ec-bfb5-c298ca107621",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "维修服务",
+      "category_l3": null,
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "电气类",
+        "电气工程及其自动化"
+      ],
+      "graduation_requirement": "2027届应届毕业生，电气、设备、暖通等相关专业；",
+      "major_requirement": "电气、设备、暖通等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "电工特种作业操作证",
+        "电工实操能力",
+        "沟通协调能力"
+      ],
+      "posted_at": "2026-11-24T11:15:59",
+      "first_seen_at": "2026-11-24T23:03:40.541462",
+      "last_seen_at": "2026-12-17T21:52:19.553730"
+    },
+    {
+      "id": 1169222,
+      "title": "智慧安防风控管理岗",
+      "company": "海南港航控股有限公司",
+      "brand": "海南港航控股",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1P1Owj1w1Tza3m2dwOSZ65Q.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=218793496113316116",
+      "status": "open",
+      "cities": [
+        "海口"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "海南",
+          "city": "海口"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "安保服务",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "治安学",
+        "公安管理学",
+        "国内安全保卫",
+        "反恐警务"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "教育背景：大学本科及以上学历，国内安全保卫、反恐警务、治安学、公安管理学等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 9000,
+      "salary_max": 9000,
+      "skills": [
+        "安防信息化系统的基本原理和操作流程",
+        "办公软件",
+        "安防管理平台",
+        "数据统计",
+        "报告撰写能力",
+        "风险识别能力"
+      ],
+      "posted_at": "2026-11-23T00:00:00",
+      "first_seen_at": "2026-11-24T21:36:43.743754",
+      "last_seen_at": "2026-12-17T19:16:53.051437"
+    },
+    {
+      "id": 1160855,
+      "title": "2027届-技术服务专家-乌鲁木齐",
+      "company": "特斯拉",
+      "brand": "特斯拉",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tesla/41460#/job/a81d466e-5f4e-4e1b-8add-f99d6ba6a04b",
+      "status": "open",
+      "cities": [
+        "乌鲁木齐"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "新疆",
+          "city": "乌鲁木齐"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "汽车服务",
+      "category_l3": "汽车维修",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程"
+      ],
+      "graduation_requirement": "2027届-技术服务专家-乌鲁木齐",
+      "major_requirement": "本科及以上学历，车辆工程及机械自动化相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "车间生产设备以及车间日常专用工具的使用方法",
+        "在线自动化工具",
+        "基础的编程语言能力",
+        "计算机语言",
+        "办公软件"
+      ],
+      "posted_at": "2026-11-20T10:04:02",
+      "first_seen_at": "2026-11-20T21:39:24.172130",
+      "last_seen_at": "2026-12-17T20:32:50.692209"
+    },
+    {
+      "id": 1156942,
+      "title": "运营管理",
+      "company": "杭州华电华源环境工程有限公司",
+      "brand": "杭州华电华源环境工程",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/OyKzA364lMV2k40TJc5JFk.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227733712836496520",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "维修服务",
+      "category_l3": null,
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "中央空调系统和相关机械设备的维修、保养"
+      ],
+      "posted_at": "2026-11-19T00:00:00",
+      "first_seen_at": "2026-11-19T21:16:26.463732",
+      "last_seen_at": "2026-12-17T19:05:05.347566"
+    },
+    {
+      "id": 1155126,
+      "title": "精英乘务员",
+      "company": "江西航空有限公司",
+      "brand": "江西航空",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=227773192192658581",
+      "status": "open",
+      "cities": [
+        "南昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "南昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "服务业",
+      "subcategory": "其他服务业职位",
+      "category_l3": "其他服务业职位",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027年毕业：本科2003.1.1以后出生，硕士2001.1.1以后出生；2027年及以前毕业：本科2002.1.1以后出生，硕士2000.1.1以后出生；",
+      "major_requirement": "教育部承认的大学本科及以上学历，专业不限；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 9000,
+      "salary_max": 9999,
+      "skills": [
+        "英语专业四级（TEM4）70分及以上",
+        "大学英语六级425分及以上",
+        "雅思6分及以上",
+        "新托福68分及以上",
+        "托业650分及以上",
+        "英语四级（CET4）在480分及以上",
+        "TOPIK韩语中级及以上",
+        "日语N2及以上",
+        "其他小语种达到国家级别考试中高级水平"
+      ],
+      "posted_at": "2026-11-19T00:00:00",
+      "first_seen_at": "2026-11-19T19:00:17.732661",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    }
+  ]
+}
