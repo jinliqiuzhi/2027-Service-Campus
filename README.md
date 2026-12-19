@@ -1,8 +1,8 @@
 # 2027 零售餐饮服务校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的零售餐饮服务方向的校招岗位（含零售管培、餐饮运营与酒店服务岗位），共 51 个，每天自动更新。
+最近 30 天企业官网新发布的零售餐饮服务方向的校招岗位（含零售管培、餐饮运营与酒店服务岗位），共 52 个，每天自动更新。
 
-最近更新：2026-12-18（北京时间）
+最近更新：2026-12-19（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_service_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -52,12 +52,11 @@
 
 - [零售](#零售)（15）
 - [餐饮](#餐饮)（14）
-- [酒店](#酒店)（10）
+- [酒店](#酒店)（11）
 - [维修服务](#维修服务)（7）
+- [汽车服务](#汽车服务)（2）
 - [安保服务](#安保服务)（2）
 - [家政/保洁](#家政保洁)（1）
-- [汽车服务](#汽车服务)（1）
-- [其他](#其他)（1）
 
 ## 零售
 
@@ -83,6 +82,8 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 达美乐中国 | 见习经理（绵阳经开万达店） | 绵阳 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216473.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE) |
+| 达美乐中国 | 见习经理（集盒前进店） | 武汉 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216477.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE) |
 | 杭州禧粤鱼捞餐饮管理 | 餐厅传菜 | 上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210402.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE) |
 | 达美乐中国 | 见习经理（荆州万达） | 荆州 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207791.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE) |
 | 深圳市正君餐饮管理顾问 | 木屋烧烤门店储备干部 | 深圳、上海 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205294.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE) |
@@ -92,16 +93,15 @@
 | 瑞幸咖啡 | 2027届储备店长-长株潭（长沙人社微信公众号） | 长沙、株洲、湘潭 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1188676.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE) |
 | 瑞幸咖啡 | 2027届储备店长-长株潭（星城e就业平台） | 长沙、株洲、湘潭 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1188678.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE) |
 | 杭州禧粤鱼捞餐饮管理 | 餐饮管培生 | 杭州、上海、南京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1188524.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE) |
-| 达美乐中国 | 见习经理（株洲神农万达） | 株洲 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1190947.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE) |
 | 瑞幸咖啡 | 2027届储备店长-太原 | 太原 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1188681.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE) |
 | 杭州禧粤鱼捞餐饮管理 | 迎宾接待岗 | 上海、杭州、南京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188545.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE) |
 | 杭州禧粤鱼捞餐饮管理 | 传菜员 | 杭州、南京、上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188550.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE) |
-| 达美乐中国 | 学生见习经理-南昌 | 南昌 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1178784.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE) |
 
 ## 酒店
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| The Ritz-Carlton Shanghai, Pudong | GC Voyager - Rooms Operations - The Ritz-Carlton Shanghai, Pudong | 上海 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215883.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%85%92%E5%BA%97) |
 | 石家庄市新世界房地产开发有限公司张家口威尼斯大酒店 | 酒店前厅接待 | 张家口 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210329.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%85%92%E5%BA%97) |
 | 希尔顿 | 前台接待 | 重庆 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1201239.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%85%92%E5%BA%97) |
 | Shenzhen Marriott Hotel Nanshan | 前台接待员 | 深圳 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1196683.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%85%92%E5%BA%97) |
@@ -117,13 +117,20 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 儒意电影 | 运维工程师（德阳） | 德阳 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216682.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1) |
+| 儒意电影 | 运维工程师（成都） | 成都 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216684.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1) |
+| 儒意电影 | 运维工程师（石河子） | 石河子 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216685.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1) |
+| 儒意电影 | 运维工程师（乌鲁木齐） | 乌鲁木齐 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216686.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1) |
+| 儒意电影 | 运维工程师（蚌埠） | 蚌埠 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216687.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1) |
 | 中国电信河池分公司 | 电源维护（河池） | 河池 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205517.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1) |
 | 中国电信来宾分公司 | 电源维护（来宾） | 来宾 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1198649.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1) |
-| 儒意电影 | 运维工程师（太原） | 太原 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169703.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1) |
-| 儒意电影 | 运维工程师（济南） | 济南 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169704.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1) |
-| 儒意电影 | 运维工程师（长沙） | 长沙 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169705.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1) |
-| 儒意电影 | 运维工程师（武汉） | 武汉 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169706.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1) |
-| 杭州华电华源环境工程 | 运营管理 | 杭州 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1156942.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1) |
+
+## 汽车服务
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 特斯拉 | 0-2年毕业生-技术服务专家-长沙 | 长沙 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216120.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E6%B1%BD%E8%BD%A6%E6%9C%8D%E5%8A%A1) |
+| 特斯拉 | 2027届-技术服务专家-乌鲁木齐 | 乌鲁木齐 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160855.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E6%B1%BD%E8%BD%A6%E6%9C%8D%E5%8A%A1) |
 
 ## 安保服务
 
@@ -137,18 +144,6 @@
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
 | 中海物业 | 环境管理岗（西安）(J16161) | 西安 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210023.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E5%AE%B6%E6%94%BF%2F%E4%BF%9D%E6%B4%81) |
-
-## 汽车服务
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 特斯拉 | 2027届-技术服务专家-乌鲁木齐 | 乌鲁木齐 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160855.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E6%B1%BD%E8%BD%A6%E6%9C%8D%E5%8A%A1) |
-
-## 其他
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 江西航空 | 精英乘务员 | 南昌 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1155126.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E5%85%B6%E4%BB%96%E6%9C%8D%E5%8A%A1%E4%B8%9A%E8%81%8C%E4%BD%8D) |
 
 ## 说明
 
