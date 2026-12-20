@@ -1,8 +1,8 @@
 # 2027 零售餐饮服务校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的零售餐饮服务方向的校招岗位（含零售管培、餐饮运营与酒店服务岗位），共 52 个，每天自动更新。
+最近 30 天企业官网新发布的零售餐饮服务方向的校招岗位（含零售管培、餐饮运营与酒店服务岗位），共 51 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_service_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -54,8 +54,8 @@
 - [餐饮](#餐饮)（14）
 - [酒店](#酒店)（11）
 - [维修服务](#维修服务)（7）
-- [汽车服务](#汽车服务)（2）
 - [安保服务](#安保服务)（2）
+- [汽车服务](#汽车服务)（1）
 - [家政/保洁](#家政保洁)（1）
 
 ## 零售
@@ -125,19 +125,18 @@
 | 中国电信河池分公司 | 电源维护（河池） | 河池 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205517.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1) |
 | 中国电信来宾分公司 | 电源维护（来宾） | 来宾 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1198649.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1) |
 
-## 汽车服务
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 特斯拉 | 0-2年毕业生-技术服务专家-长沙 | 长沙 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216120.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E6%B1%BD%E8%BD%A6%E6%9C%8D%E5%8A%A1) |
-| 特斯拉 | 2027届-技术服务专家-乌鲁木齐 | 乌鲁木齐 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160855.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E6%B1%BD%E8%BD%A6%E6%9C%8D%E5%8A%A1) |
-
 ## 安保服务
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
 | 中国旅游集团 | 维护运营岗 | 大理白族自治州 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192815.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E5%AE%89%E4%BF%9D%E6%9C%8D%E5%8A%A1) |
 | 海南港航控股 | 智慧安防风控管理岗 | 海口 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1169222.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E5%AE%89%E4%BF%9D%E6%9C%8D%E5%8A%A1) |
+
+## 汽车服务
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 特斯拉 | 0-2年毕业生-技术服务专家-长沙 | 长沙 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216120.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E6%B1%BD%E8%BD%A6%E6%9C%8D%E5%8A%A1) |
 
 ## 家政/保洁
 
