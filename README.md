@@ -1,8 +1,8 @@
 # 2027 零售餐饮服务校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的零售餐饮服务方向的校招岗位（含零售管培、餐饮运营与酒店服务岗位），兼顾 2026 届春招补录与 2027 届校招，共 **52** 个，每天自动更新。
+最近 30 天企业官网新发布的零售餐饮服务方向的校招岗位（含零售管培、餐饮运营与酒店服务岗位），兼顾 2026 届春招补录与 2027 届校招，共 **53** 个，每天自动更新。
 
-最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-23**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>52</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_campus">锦鲤求职 · 零售餐饮服务校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>53</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_campus">锦鲤求职 · 零售餐饮服务校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_campus">
@@ -30,13 +30,34 @@
 
 ## 目录
 
+- [餐饮](#餐饮)（16）
 - [零售](#零售)（16）
-- [餐饮](#餐饮)（15）
 - [酒店](#酒店)（11）
 - [维修服务](#维修服务)（7）
 - [汽车服务](#汽车服务)（1）
 - [家政/保洁](#家政保洁)（1）
 - [安保服务](#安保服务)（1）
+
+## 餐饮
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **一鸣食品** | **[烘焙技术储干（武汉地区）(J15022)](https://jinliqiuzhi.com/jobs/1219279.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 武汉 | 2026-12-21 | — |
+| **达美乐中国** | **[见习经理（新津碧乐城店）](https://jinliqiuzhi.com/jobs/1219176.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 成都 | 2026-12-21 | — |
+| **Sheraton Chengdu Lido Hotel** | **[F&B Trainee 餐饮部协调员](https://jinliqiuzhi.com/jobs/1218344.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 成都 | 2026-12-21 | — |
+| **达美乐中国** | **[见习经理（绵阳经开万达店）](https://jinliqiuzhi.com/jobs/1216473.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 绵阳 | 2026-12-18 | — |
+| ↳ | **[见习经理（集盒前进店）](https://jinliqiuzhi.com/jobs/1216477.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 武汉 | 2026-12-18 | — |
+| **杭州禧粤鱼捞餐饮管理** | **[餐厅传菜](https://jinliqiuzhi.com/jobs/1210402.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 上海 | 2026-12-15 | — |
+| **达美乐中国** | **[见习经理（荆州万达）](https://jinliqiuzhi.com/jobs/1207791.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 荆州 | 2026-12-14 | — |
+| **深圳市正君餐饮管理顾问** | **[木屋烧烤门店储备干部](https://jinliqiuzhi.com/jobs/1205294.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 深圳、上海 | 2026-12-11 | — |
+| ↳ | **[木屋烧烤门店储备干部](https://jinliqiuzhi.com/jobs/1205295.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 深圳、上海 | 2026-12-11 | — |
+| **达美乐中国** | **[见习经理（光谷万象天地店）](https://jinliqiuzhi.com/jobs/1201258.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 武汉 | 2026-12-09 | — |
+| **瑞幸咖啡** | **[2027届储备店长-长株潭（长沙人社微信公众号）](https://jinliqiuzhi.com/jobs/1188676.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 长沙、株洲、湘潭 | 2026-12-03 | — |
+| ↳ | **[2027届储备店长-长株潭（星城e就业平台）](https://jinliqiuzhi.com/jobs/1188678.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 长沙、株洲、湘潭 | 2026-12-03 | — |
+| **杭州禧粤鱼捞餐饮管理** | **[餐饮管培生](https://jinliqiuzhi.com/jobs/1188524.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 杭州、上海、南京 | 2026-12-03 | — |
+| **瑞幸咖啡** | **[2027届储备店长-太原](https://jinliqiuzhi.com/jobs/1188681.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 太原 | 2026-12-02 | — |
+| **杭州禧粤鱼捞餐饮管理** | **[迎宾接待岗](https://jinliqiuzhi.com/jobs/1188545.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 上海、杭州、南京 | 2026-12-01 | — |
+| ↳ | **[传菜员](https://jinliqiuzhi.com/jobs/1188550.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 杭州、南京、上海 | 2026-12-01 | — |
 
 ## 零售
 
@@ -58,26 +79,6 @@
 | ↳ | **[零售管培生（湖南永州）-上市公司/五险一金](https://jinliqiuzhi.com/jobs/1170331.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 永州 | 2026-11-25 | — |
 | ↳ | **[零售管培生（湖南永州）-上市公司/五险一金](https://jinliqiuzhi.com/jobs/1170333.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 永州 | 2026-11-25 | — |
 | ↳ | **[27届零售管培生（广东）](https://jinliqiuzhi.com/jobs/1170335.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 广州 | 2026-11-25 | — |
-
-## 餐饮
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **一鸣食品** | **[烘焙技术储干（武汉地区）(J15022)](https://jinliqiuzhi.com/jobs/1219279.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 武汉 | 2026-12-21 | — |
-| **达美乐中国** | **[见习经理（新津碧乐城店）](https://jinliqiuzhi.com/jobs/1219176.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 成都 | 2026-12-21 | — |
-| ↳ | **[见习经理（绵阳经开万达店）](https://jinliqiuzhi.com/jobs/1216473.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 绵阳 | 2026-12-18 | — |
-| ↳ | **[见习经理（集盒前进店）](https://jinliqiuzhi.com/jobs/1216477.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 武汉 | 2026-12-18 | — |
-| **杭州禧粤鱼捞餐饮管理** | **[餐厅传菜](https://jinliqiuzhi.com/jobs/1210402.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 上海 | 2026-12-15 | — |
-| **达美乐中国** | **[见习经理（荆州万达）](https://jinliqiuzhi.com/jobs/1207791.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 荆州 | 2026-12-14 | — |
-| **深圳市正君餐饮管理顾问** | **[木屋烧烤门店储备干部](https://jinliqiuzhi.com/jobs/1205294.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 深圳、上海 | 2026-12-11 | — |
-| ↳ | **[木屋烧烤门店储备干部](https://jinliqiuzhi.com/jobs/1205295.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 深圳、上海 | 2026-12-11 | — |
-| **达美乐中国** | **[见习经理（光谷万象天地店）](https://jinliqiuzhi.com/jobs/1201258.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 武汉 | 2026-12-09 | — |
-| **瑞幸咖啡** | **[2027届储备店长-长株潭（长沙人社微信公众号）](https://jinliqiuzhi.com/jobs/1188676.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 长沙、株洲、湘潭 | 2026-12-03 | — |
-| ↳ | **[2027届储备店长-长株潭（星城e就业平台）](https://jinliqiuzhi.com/jobs/1188678.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 长沙、株洲、湘潭 | 2026-12-03 | — |
-| **杭州禧粤鱼捞餐饮管理** | **[餐饮管培生](https://jinliqiuzhi.com/jobs/1188524.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 杭州、上海、南京 | 2026-12-03 | — |
-| **瑞幸咖啡** | **[2027届储备店长-太原](https://jinliqiuzhi.com/jobs/1188681.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 太原 | 2026-12-02 | — |
-| **杭州禧粤鱼捞餐饮管理** | **[迎宾接待岗](https://jinliqiuzhi.com/jobs/1188545.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 上海、杭州、南京 | 2026-12-01 | — |
-| ↳ | **[传菜员](https://jinliqiuzhi.com/jobs/1188550.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 杭州、南京、上海 | 2026-12-01 | — |
 
 ## 酒店
 
