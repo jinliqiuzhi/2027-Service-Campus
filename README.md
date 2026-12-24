@@ -1,8 +1,8 @@
 # 2027 零售餐饮服务校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的零售餐饮服务方向的校招岗位（含零售管培、餐饮运营与酒店服务岗位），兼顾 2026 届春招补录与 2027 届校招，共 **53** 个，每天自动更新。
+最近 30 天企业官网新发布的零售餐饮服务方向的校招岗位（含零售管培、餐饮运营与酒店服务岗位），兼顾 2026 届春招补录与 2027 届校招，共 **52** 个，每天自动更新。
 
-最近更新：**2026-12-23**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>53</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_campus">锦鲤求职 · 零售餐饮服务校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>52</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_campus">锦鲤求职 · 零售餐饮服务校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_campus">
@@ -30,11 +30,11 @@
 
 ## 目录
 
-- [餐饮](#餐饮)（16）
-- [零售](#零售)（16）
+- [餐饮](#餐饮)（17）
+- [零售](#零售)（13）
 - [酒店](#酒店)（11）
 - [维修服务](#维修服务)（7）
-- [汽车服务](#汽车服务)（1）
+- [汽车服务](#汽车服务)（2）
 - [家政/保洁](#家政保洁)（1）
 - [安保服务](#安保服务)（1）
 
@@ -42,6 +42,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **西安珍膳兰湘子餐饮管理** | **[餐饮运营管培生](https://jinliqiuzhi.com/jobs/1223106.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 西安 | 2026-12-23 | — |
 | **一鸣食品** | **[烘焙技术储干（武汉地区）(J15022)](https://jinliqiuzhi.com/jobs/1219279.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 武汉 | 2026-12-21 | — |
 | **达美乐中国** | **[见习经理（新津碧乐城店）](https://jinliqiuzhi.com/jobs/1219176.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 成都 | 2026-12-21 | — |
 | **Sheraton Chengdu Lido Hotel** | **[F&B Trainee 餐饮部协调员](https://jinliqiuzhi.com/jobs/1218344.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%A4%90%E9%A5%AE)** | 成都 | 2026-12-21 | — |
@@ -65,9 +66,6 @@
 |---|---|---|---|---|
 | **一鸣食品** | **[门店运营储干（武汉地区）(J15021)](https://jinliqiuzhi.com/jobs/1219280.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 武汉、温州 | 2026-12-21 | — |
 | **孩子王** | **[零售管培生（全国）8244](https://jinliqiuzhi.com/jobs/1204907.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 武汉 | 2026-12-11 | — |
-| **沃尔玛中国** | **[沃尔玛业态社区店管培生](https://jinliqiuzhi.com/jobs/1201475.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 深圳 | 2026-12-09 | — |
-| ↳ | **[沃尔玛业态社区店管培生](https://jinliqiuzhi.com/jobs/1201474.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 广州 | 2026-12-09 | — |
-| ↳ | **[沃尔玛业态社区店管培生](https://jinliqiuzhi.com/jobs/1201473.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 苏州 | 2026-12-09 | — |
 | **华润万家** | **[精品超市事业部-营运管培生-太原](https://jinliqiuzhi.com/jobs/1194363.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 太原 | 2026-12-07 | — |
 | **沃尔玛业态** | **[沃尔玛社区店管培生-广州](https://jinliqiuzhi.com/jobs/1178550.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 广州 | 2026-11-27 | — |
 | ↳ | **[沃尔玛社区店管培生-深圳](https://jinliqiuzhi.com/jobs/1178549.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 深圳 | 2026-11-27 | — |
@@ -112,7 +110,8 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **特斯拉** | **[0-2年毕业生-技术服务专家-长沙](https://jinliqiuzhi.com/jobs/1216120.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E6%B1%BD%E8%BD%A6%E6%9C%8D%E5%8A%A1)** | 长沙 | 2026-12-18 | — |
+| **特斯拉** | **[0-2年毕业生-服务专家-湖北武汉](https://jinliqiuzhi.com/jobs/1222583.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E6%B1%BD%E8%BD%A6%E6%9C%8D%E5%8A%A1)** | 武汉 | 2026-12-23 | — |
+| ↳ | **[0-2年毕业生-技术服务专家-长沙](https://jinliqiuzhi.com/jobs/1216120.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E6%B1%BD%E8%BD%A6%E6%9C%8D%E5%8A%A1)** | 长沙 | 2026-12-18 | — |
 
 ## 家政/保洁
 
