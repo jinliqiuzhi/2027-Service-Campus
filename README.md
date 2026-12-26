@@ -1,8 +1,8 @@
 # 2027 零售餐饮服务校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的零售餐饮服务方向的校招岗位（含零售管培、餐饮运营与酒店服务岗位），兼顾 2026 届春招补录与 2027 届校招，共 **50** 个，每天自动更新。
+最近 30 天企业官网新发布的零售餐饮服务方向的校招岗位（含零售管培、餐饮运营与酒店服务岗位），兼顾 2026 届春招补录与 2027 届校招，共 **45** 个，每天自动更新。
 
-最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-26**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>50</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_campus">锦鲤求职 · 零售餐饮服务校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>45</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_campus">锦鲤求职 · 零售餐饮服务校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_campus">
@@ -32,8 +32,8 @@
 
 - [餐饮](#餐饮)（18）
 - [酒店](#酒店)（11）
-- [零售](#零售)（10）
 - [维修服务](#维修服务)（7）
+- [零售](#零售)（5）
 - [汽车服务](#汽车服务)（2）
 - [家政/保洁](#家政保洁)（1）
 - [安保服务](#安保服务)（1）
@@ -77,21 +77,6 @@
 | ↳ | **[客房运营岗](https://jinliqiuzhi.com/jobs/1192708.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%85%92%E5%BA%97)** | 吉林 | 2026-12-04 | — |
 | **Renaissance Suzhou Hotel** | **[GC Voyager - Rooms Operations - Renaissance Suzhou Hotel](https://jinliqiuzhi.com/jobs/1176484.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%85%92%E5%BA%97)** | 苏州 | 2026-11-27 | — |
 
-## 零售
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **一鸣食品** | **[门店运营储干（武汉地区）(J15021)](https://jinliqiuzhi.com/jobs/1219280.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 武汉、温州 | 2026-12-21 | — |
-| **孩子王** | **[零售管培生（全国）8244](https://jinliqiuzhi.com/jobs/1204907.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 武汉 | 2026-12-11 | — |
-| **华润万家** | **[精品超市事业部-营运管培生-太原](https://jinliqiuzhi.com/jobs/1194363.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 太原 | 2026-12-07 | — |
-| **沃尔玛业态** | **[沃尔玛社区店管培生-广州](https://jinliqiuzhi.com/jobs/1178550.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 广州 | 2026-11-27 | — |
-| ↳ | **[沃尔玛社区店管培生-深圳](https://jinliqiuzhi.com/jobs/1178549.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 深圳 | 2026-11-27 | — |
-| **湖北悦联商业管理** | **[2027届管培生（武汉）(J11246)](https://jinliqiuzhi.com/jobs/1173801.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 武汉、孝感 | 2026-11-26 | — |
-| ↳ | **[管培生（武汉）(J10184)](https://jinliqiuzhi.com/jobs/1173798.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 武汉、孝感 | 2026-11-26 | — |
-| ↳ | **[2027届管培生（江苏）(J11247)](https://jinliqiuzhi.com/jobs/1173713.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 南京 | 2026-11-26 | — |
-| ↳ | **[管培生（江苏）(J10951)](https://jinliqiuzhi.com/jobs/1173712.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 南京 | 2026-11-26 | — |
-| **孩子王** | **[零售管培生（全国）](https://jinliqiuzhi.com/jobs/1173888.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 合肥 | 2026-11-26 | — |
-
 ## 维修服务
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
@@ -103,6 +88,16 @@
 | ↳ | **[运维工程师（蚌埠）](https://jinliqiuzhi.com/jobs/1216687.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1)** | 蚌埠 | 2026-12-18 | — |
 | **中国电信河池分公司** | **[电源维护（河池）](https://jinliqiuzhi.com/jobs/1205517.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1)** | 河池 | 2026-12-11 | — |
 | **中国电信来宾分公司** | **[电源维护（来宾）](https://jinliqiuzhi.com/jobs/1198649.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E7%BB%B4%E4%BF%AE%E6%9C%8D%E5%8A%A1)** | 来宾 | 2026-12-08 | — |
+
+## 零售
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **一鸣食品** | **[门店运营储干（武汉地区）(J15021)](https://jinliqiuzhi.com/jobs/1219280.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 武汉、温州 | 2026-12-21 | — |
+| **孩子王** | **[零售管培生（全国）8244](https://jinliqiuzhi.com/jobs/1204907.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 武汉 | 2026-12-11 | — |
+| **华润万家** | **[精品超市事业部-营运管培生-太原](https://jinliqiuzhi.com/jobs/1194363.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 太原 | 2026-12-07 | — |
+| **沃尔玛业态** | **[沃尔玛社区店管培生-广州](https://jinliqiuzhi.com/jobs/1178550.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 广州 | 2026-11-27 | — |
+| ↳ | **[沃尔玛社区店管培生-深圳](https://jinliqiuzhi.com/jobs/1178549.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_campus&utm_content=%E9%9B%B6%E5%94%AE)** | 深圳 | 2026-11-27 | — |
 
 ## 汽车服务
 

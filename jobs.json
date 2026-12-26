@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25",
-  "from": "2026-11-26",
+  "updated": "2026-12-26",
+  "from": "2026-11-27",
   "jobs": [
     {
       "id": 1225013,
@@ -55,7 +55,7 @@
       ],
       "posted_at": "2026-12-24T06:09:46",
       "first_seen_at": "2026-12-24T21:22:44.899244",
-      "last_seen_at": "2026-12-24T21:24:15.416702"
+      "last_seen_at": "2026-12-25T20:56:39.252426"
     },
     {
       "id": 1222583,
@@ -117,7 +117,7 @@
       ],
       "posted_at": "2026-12-23T05:12:13",
       "first_seen_at": "2026-12-23T20:26:47.076892",
-      "last_seen_at": "2026-12-24T20:32:33.553328"
+      "last_seen_at": "2026-12-25T20:33:39.198174"
     },
     {
       "id": 1223106,
@@ -168,7 +168,7 @@
       "skills": [],
       "posted_at": "2026-12-23T02:08:28",
       "first_seen_at": "2026-12-23T20:54:23.574397",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1219279,
@@ -219,7 +219,7 @@
       ],
       "posted_at": "2026-12-21T07:17:45",
       "first_seen_at": "2026-12-21T21:46:49.356135",
-      "last_seen_at": "2026-12-24T21:46:40.493900"
+      "last_seen_at": "2026-12-25T21:44:31.792510"
     },
     {
       "id": 1219280,
@@ -278,7 +278,7 @@
       ],
       "posted_at": "2026-12-21T07:17:06",
       "first_seen_at": "2026-12-21T21:46:49.356135",
-      "last_seen_at": "2026-12-24T21:46:40.493900"
+      "last_seen_at": "2026-12-25T21:44:31.792510"
     },
     {
       "id": 1219176,
@@ -434,7 +434,7 @@
       ],
       "posted_at": "2026-12-18T09:51:25",
       "first_seen_at": "2026-12-18T22:02:36.891200",
-      "last_seen_at": "2026-12-24T22:06:40.311883"
+      "last_seen_at": "2026-12-25T22:06:22.324273"
     },
     {
       "id": 1216684,
@@ -491,7 +491,7 @@
       ],
       "posted_at": "2026-12-18T09:46:46",
       "first_seen_at": "2026-12-18T22:02:36.891200",
-      "last_seen_at": "2026-12-24T22:06:40.311883"
+      "last_seen_at": "2026-12-25T22:06:22.324273"
     },
     {
       "id": 1216685,
@@ -548,7 +548,7 @@
       ],
       "posted_at": "2026-12-18T09:40:33",
       "first_seen_at": "2026-12-18T22:02:36.891200",
-      "last_seen_at": "2026-12-24T22:06:40.311883"
+      "last_seen_at": "2026-12-25T22:06:22.324273"
     },
     {
       "id": 1216686,
@@ -606,7 +606,7 @@
       ],
       "posted_at": "2026-12-18T09:36:42",
       "first_seen_at": "2026-12-18T22:02:36.891200",
-      "last_seen_at": "2026-12-24T22:06:40.311883"
+      "last_seen_at": "2026-12-25T22:06:22.324273"
     },
     {
       "id": 1216687,
@@ -664,7 +664,7 @@
       ],
       "posted_at": "2026-12-18T09:33:24",
       "first_seen_at": "2026-12-18T22:02:36.891200",
-      "last_seen_at": "2026-12-24T22:06:40.311883"
+      "last_seen_at": "2026-12-25T22:06:22.324273"
     },
     {
       "id": 1216473,
@@ -876,7 +876,7 @@
       ],
       "posted_at": "2026-12-18T06:29:34",
       "first_seen_at": "2026-12-18T20:43:23.321663",
-      "last_seen_at": "2026-12-24T20:42:11.973519"
+      "last_seen_at": "2026-12-25T20:40:23.005233"
     },
     {
       "id": 1210329,
@@ -923,7 +923,7 @@
       "skills": [],
       "posted_at": "2026-12-15T08:30:43",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1210023,
@@ -975,7 +975,7 @@
       "skills": [],
       "posted_at": "2026-12-15T07:21:17",
       "first_seen_at": "2026-12-15T20:39:12.022805",
-      "last_seen_at": "2026-12-24T21:00:37.740534"
+      "last_seen_at": "2026-12-25T20:26:39.399236"
     },
     {
       "id": 1210402,
@@ -1024,7 +1024,7 @@
       ],
       "posted_at": "2026-12-15T05:39:05",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1207791,
@@ -1136,7 +1136,7 @@
       ],
       "posted_at": "2026-12-11T08:09:43",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1205295,
@@ -1200,7 +1200,7 @@
       ],
       "posted_at": "2026-12-11T08:06:33",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1204907,
@@ -1255,7 +1255,7 @@
       ],
       "posted_at": "2026-12-11T06:24:06",
       "first_seen_at": "2026-12-11T20:34:38.687993",
-      "last_seen_at": "2026-12-24T20:52:22.820971"
+      "last_seen_at": "2026-12-25T20:50:23.528706"
     },
     {
       "id": 1205517,
@@ -1308,7 +1308,7 @@
       ],
       "posted_at": "2026-12-11T03:30:25",
       "first_seen_at": "2026-12-11T21:27:57.031606",
-      "last_seen_at": "2026-12-24T20:51:08.315790"
+      "last_seen_at": "2026-12-25T21:14:23.693838"
     },
     {
       "id": 1201239,
@@ -1366,7 +1366,7 @@
       ],
       "posted_at": "2026-12-09T06:55:44",
       "first_seen_at": "2026-12-09T21:43:56.941275",
-      "last_seen_at": "2026-12-24T21:39:11.785692"
+      "last_seen_at": "2026-12-25T21:27:18.417133"
     },
     {
       "id": 1201258,
@@ -1522,7 +1522,7 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T21:27:58.034462",
-      "last_seen_at": "2026-12-24T20:51:08.315790"
+      "last_seen_at": "2026-12-25T21:14:23.693838"
     },
     {
       "id": 1198156,
@@ -1571,7 +1571,7 @@
       ],
       "posted_at": "2026-12-08T00:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1196003,
@@ -1623,7 +1623,7 @@
       ],
       "posted_at": "2026-12-07T09:00:00",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1196750,
@@ -1682,7 +1682,7 @@
       "skills": [],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-08T19:20:01.294410",
-      "last_seen_at": "2026-12-24T19:17:16.461661"
+      "last_seen_at": "2026-12-25T19:17:58.992019"
     },
     {
       "id": 1194363,
@@ -1737,7 +1737,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:08:15.308210",
-      "last_seen_at": "2026-12-24T19:09:16.369991"
+      "last_seen_at": "2026-12-25T19:07:16.069603"
     },
     {
       "id": 1192821,
@@ -1781,7 +1781,7 @@
       ],
       "posted_at": "2026-12-04T08:30:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1192815,
@@ -1838,7 +1838,7 @@
       ],
       "posted_at": "2026-12-04T08:30:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1192709,
@@ -1892,7 +1892,7 @@
       ],
       "posted_at": "2026-12-04T08:30:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1192708,
@@ -1949,7 +1949,7 @@
       ],
       "posted_at": "2026-12-04T08:30:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1188676,
@@ -2013,7 +2013,7 @@
       "skills": [],
       "posted_at": "2026-12-03T09:40:15",
       "first_seen_at": "2026-12-03T17:58:32.101698",
-      "last_seen_at": "2026-12-24T20:06:40.167517"
+      "last_seen_at": "2026-12-25T20:07:40.082570"
     },
     {
       "id": 1188678,
@@ -2079,7 +2079,7 @@
       ],
       "posted_at": "2026-12-03T09:27:40",
       "first_seen_at": "2026-12-03T17:58:32.101698",
-      "last_seen_at": "2026-12-24T20:06:40.167517"
+      "last_seen_at": "2026-12-25T20:07:40.082570"
     },
     {
       "id": 1188524,
@@ -2138,7 +2138,7 @@
       "skills": [],
       "posted_at": "2026-12-03T09:20:21",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1188681,
@@ -2194,7 +2194,7 @@
       ],
       "posted_at": "2026-12-02T03:16:13",
       "first_seen_at": "2026-12-03T17:58:32.101698",
-      "last_seen_at": "2026-12-24T20:06:40.167517"
+      "last_seen_at": "2026-12-25T20:07:40.082570"
     },
     {
       "id": 1188545,
@@ -2259,7 +2259,7 @@
       "skills": [],
       "posted_at": "2026-12-01T08:11:40",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1188550,
@@ -2318,7 +2318,7 @@
       "skills": [],
       "posted_at": "2026-12-01T02:42:02",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
+      "last_seen_at": "2026-12-25T20:56:23.573821"
     },
     {
       "id": 1176484,
@@ -2423,7 +2423,7 @@
       "skills": [],
       "posted_at": "2026-11-27T07:10:12.574000",
       "first_seen_at": "2026-11-27T21:00:43.248050",
-      "last_seen_at": "2026-12-24T19:12:51.715844"
+      "last_seen_at": "2026-12-25T19:20:42.720766"
     },
     {
       "id": 1178549,
@@ -2476,296 +2476,7 @@
       ],
       "posted_at": "2026-11-27T07:09:56.233000",
       "first_seen_at": "2026-11-27T21:00:43.248050",
-      "last_seen_at": "2026-12-24T19:12:51.715844"
-    },
-    {
-      "id": 1173801,
-      "title": "2027届管培生（武汉）(J11246)",
-      "company": "湖北悦联商业管理有限公司",
-      "brand": "湖北悦联商业管理",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Fp7dLEpyFJ4fKUZw21FUGw.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228752061963964123",
-      "status": "open",
-      "cities": [
-        "武汉",
-        "孝感"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "武汉"
-        },
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "孝感"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "服务业",
-      "subcategory": "零售",
-      "category_l3": "卖场经理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [
-        "管理学"
-      ],
-      "graduation_requirement": "2027届管培生（武汉）(J11246)\n2027届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业；",
-      "major_requirement": "2027届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 7500,
-      "salary_max": 7500,
-      "skills": [],
-      "posted_at": "2026-11-26T12:00:00",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
-    },
-    {
-      "id": 1173798,
-      "title": "管培生（武汉）(J10184)",
-      "company": "湖北悦联商业管理有限公司",
-      "brand": "湖北悦联商业管理",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Fp7dLEpyFJ4fKUZw21FUGw.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228753482608283355",
-      "status": "open",
-      "cities": [
-        "武汉",
-        "孝感"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "武汉"
-        },
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "孝感"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "服务业",
-      "subcategory": "零售",
-      "category_l3": "门店店长",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [
-        "管理学"
-      ],
-      "graduation_requirement": "2024-2026届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业；",
-      "major_requirement": "2024-2026届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "经验不限",
-      "graduation_years": [
-        2024,
-        2025,
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 7500,
-      "salary_max": 7500,
-      "skills": [],
-      "posted_at": "2026-11-26T12:00:00",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
-    },
-    {
-      "id": 1173713,
-      "title": "2027届管培生（江苏）(J11247)",
-      "company": "湖北悦联商业管理有限公司",
-      "brand": "湖北悦联商业管理",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Fp7dLEpyFJ4fKUZw21FUGw.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228753021587164866",
-      "status": "open",
-      "cities": [
-        "南京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "服务业",
-      "subcategory": "零售",
-      "category_l3": "卖场经理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [
-        "管理学"
-      ],
-      "graduation_requirement": "2027届管培生（江苏）(J11247)\n2027届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业；",
-      "major_requirement": "2027届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 8000,
-      "salary_max": 8000,
-      "skills": [
-        "发现问题及解决问题的能力",
-        "总结思考",
-        "沟通能力",
-        "组织协调能力"
-      ],
-      "posted_at": "2026-11-26T12:00:00",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
-    },
-    {
-      "id": 1173712,
-      "title": "管培生（江苏）(J10951)",
-      "company": "湖北悦联商业管理有限公司",
-      "brand": "湖北悦联商业管理",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Fp7dLEpyFJ4fKUZw21FUGw.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228754026206858961",
-      "status": "open",
-      "cities": [
-        "南京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        },
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": ""
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "服务业",
-      "subcategory": "零售",
-      "category_l3": "卖场经理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [
-        "管理学"
-      ],
-      "graduation_requirement": "1.2024-2026届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业；",
-      "major_requirement": "2024-2026届本科毕业生，限经管数统类/商贸物流类/财会类/AI与算法/烹饪与食品专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "经验不限",
-      "graduation_years": [
-        2024,
-        2025,
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 8000,
-      "salary_max": 8000,
-      "skills": [
-        "发现问题及解决问题的能力",
-        "沟通能力",
-        "组织协调能力"
-      ],
-      "posted_at": "2026-11-26T12:00:00",
-      "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-24T20:56:23.349977"
-    },
-    {
-      "id": 1173888,
-      "title": "零售管培生（全国）",
-      "company": "孩子王",
-      "brand": "孩子王",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1jUSju3w4PO340vCz52CbuyQ.png",
-      "company_tags": [
-        "unicorn",
-        "foreign",
-        "listed"
-      ],
-      "url": "https://jobs.cekid.com/rkhy/rkhy-recruitment/postDetail?postId=16880",
-      "status": "open",
-      "cities": [
-        "合肥"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "安徽",
-          "city": "合肥"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "服务业",
-      "subcategory": "零售",
-      "category_l3": "门店店长",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [],
-      "graduation_requirement": "学历背景：27届本科及以上学历毕业生，专业不限。",
-      "major_requirement": "专业不限",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "沟通表达能力"
-      ],
-      "posted_at": "2026-11-26T11:51:15",
-      "first_seen_at": "2026-11-26T19:01:26.332158",
-      "last_seen_at": "2026-12-24T20:52:22.820971"
+      "last_seen_at": "2026-12-25T19:20:42.720766"
     }
   ]
 }
